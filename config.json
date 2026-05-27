@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "emailsarse",
+        "uuid": 23711240,
+        "checksum": "09yb0h"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
